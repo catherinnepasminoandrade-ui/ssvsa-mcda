@@ -1,5 +1,8 @@
 # Priorización multicriterio de los hospitales con urgencia del SSVSA (DEIS)
 
+Autores:
+- Patricio Pizarro Manzano.
+- 
 Reproduce todas las cifras, tablas y figuras del manuscrito "Decisión multicriterio para priorizar la asignación de recursos entre los establecimientos del Servicio de Salud Valparaíso San Antonio".
 
 Repositorio: https://github.com/catherinnepasminoandrade-ui/ssvsa-mcda. El manuscrito cita el commit `529126d` (código, datos extraídos y resultados); los commits posteriores solo actualizan el manuscrito y esta documentación, sin cambiar código ni resultados. Verificado el 17-12-2026: un clon limpio con `python run_all.py` pasa las 12 pruebas y regenera los 55 archivos de `results/` y las 12 figuras idénticos byte a byte a los del repositorio (~45 s).
